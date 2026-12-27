@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.0
+
+- **For LightCraft 0.24.0 and newer, with Infrared camera look on.** 0.24.0 added a per-photo **Infrared camera
+  look** (Profile section) that starts an IR raw from the colour the camera saw, as the presets assume. Tick it on
+  each IR photo before applying a preset. The README's install and usage steps say so, and the IR playground and
+  pull-request build instructions are gone now that the Channel Mixer is in LightCraft releases.
+- **New preset: Amber Forest, Teal Sky** (Wild group): amber-gold foliage under a teal sky. Its mixer rows don't add
+  up to 100 %, so the pick may refuse on some photos; see the README.
+- **A guide to editing infrared photos in LightCraft** ([GUIDE.md](GUIDE.md)).
+- The other fifteen presets are unchanged.
+
 ## 1.2.0
 
 - **A download for each group:** `ir-presets-classic.lcpreset`, `ir-presets-wild.lcpreset` and

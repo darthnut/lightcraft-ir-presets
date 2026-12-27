@@ -1,24 +1,22 @@
 # LightCraft IR Presets
 
-Fifteen infrared presets for [LightCraft](https://github.com/storytold/lightcraft), built on its RGB **Channel
+Sixteen infrared presets for [LightCraft](https://github.com/storytold/lightcraft), built on its RGB **Channel
 Mixer**: classic red/blue swaps, a few wild false-colour looks, and some silly ones on purpose.
 
-**Not official, not part of LightCraft.** The Channel Mixer these presets use is proposed in
-[storytold/lightcraft#3579](https://github.com/storytold/lightcraft/pull/3579) and isn't in a LightCraft release yet.
-Until it is, the presets need a build of that pull request (see [below](#which-lightcraft)). In a LightCraft
-without the Channel Mixer they import, but only the white balance and tone settings apply, which gives a strong blue
-cast.
+**Not official, not part of LightCraft.** They need **LightCraft 0.24.0 or newer** (see
+[below](#which-lightcraft)), with **Infrared camera look** turned on for each photo.
 
-![The fifteen presets on one 590 nm photo of Mt. Hood](images/contact-sheet.jpg)
+New to infrared editing? [The guide](GUIDE.md) walks through an IR raw from start to finish and explains what the
+presets do.
+
+![Fifteen of the presets on one 590 nm photo of Mt. Hood](images/contact-sheet.jpg)
 
 ## Install
 
-**Requires a LightCraft with the Channel Mixer** ([PR #3579](https://github.com/storytold/lightcraft/pull/3579)):
-the [IR playground](https://darthnut.github.io/lightcraft-ir-recipes/) or a build of the PR
-([see below](#which-lightcraft)). A regular LightCraft release imports the presets but can't apply them.
+**Requires LightCraft 0.24.0 or newer** ([see below](#which-lightcraft)).
 
 1. Download from the [latest release](../../releases/latest):
-   - **`IR Recipes.lcpreset`** (it downloads as `IR.Recipes.lcpreset`) for all fifteen presets in one file, or
+   - **`IR Recipes.lcpreset`** (it downloads as `IR.Recipes.lcpreset`) for all sixteen presets in one file, or
    - one group: `ir-presets-classic.lcpreset`, `ir-presets-wild.lcpreset` or `ir-presets-silly.lcpreset`, or
    - just the ones you want: each preset is also its own file, named after it (`classic-swap.lcpreset`,
      `aerochrome.lcpreset`…).
@@ -40,6 +38,10 @@ the Presets panel), then import the new file.
 
 ## Using them
 
+0. **Turn on Infrared camera look.** In the **Profile** section of the Edit panel, tick **Infrared camera look**. It
+   belongs to the photo, so tick it on each IR photo; a preset doesn't change it. The presets were made with it on:
+   with it off, most of them come out far too red or too dark. The box only shows for camera raw files (ARW, NEF,
+   CR3, RAF and the like), not DNGs, and not while an imported camera profile (DCP) is chosen.
 1. **Click a preset.** It sets the Channel Mixer and white balance, plus a few touches like Vibrance or Contrast.
 2. **If the name says "(pick …)", pick.** In the **Channel Mixer** section, click the picker (the eyedropper):
 
@@ -78,7 +80,7 @@ full-spectrum cameras with an IR filter. At **850 nm** and beyond there's almost
 > and the subject all change it, so your result is likely to differ, sometimes a lot. Treat the presets as starting
 > points for your own edits: open **Channel Mixer** afterwards and adjust from there.
 
-Download a whole group in one file, or each preset on its own (⬇ in the last column). Or get all fifteen: [⬇ `IR.Recipes.lcpreset`](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/IR.Recipes.lcpreset).
+Download a whole group in one file, or each preset on its own (⬇ in the last column). Or get all sixteen: [⬇ `IR.Recipes.lcpreset`](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/IR.Recipes.lcpreset).
 
 ### IR Recipes 1 · Classic
 
@@ -96,11 +98,12 @@ Swaps and monochrome: the looks most IR photographers start from. All 7 in one f
 
 ### IR Recipes 2 · Wild
 
-False-colour looks that send foliage and sky to new hues. All 5 in one file: [⬇ `ir-presets-wild.lcpreset`](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/ir-presets-wild.lcpreset)
+False-colour looks that send foliage and sky to new hues. All 6 in one file: [⬇ `ir-presets-wild.lcpreset`](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/ir-presets-wild.lcpreset)
 
 | Preset | Pick | Look | Download |
 | --- | --- | --- | --- |
 | Faux Aerochrome | neutral | Red foliage in the style of Kodak Aerochrome film | [⬇](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/aerochrome.lcpreset) |
+| Amber Forest, Teal Sky | neutral | Amber-gold foliage under a teal sky. Comes out a little dark: raise Exposure by what the pick says | [⬇](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/amber-forest.lcpreset) |
 | Fake Summer | neutral | Green trees again, though not quite the right green | [⬇](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/fake-summer.lcpreset) |
 | Teal Forest, Orange Sky | neutral | Complementary teal and orange | [⬇](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/teal-forest.lcpreset) |
 | Lava Fields | neutral | Brick-red land under a violet sky | [⬇](https://github.com/darthnut/lightcraft-ir-presets/releases/latest/download/lava.lcpreset) |
@@ -124,34 +127,25 @@ change the colours.
 
 ## Which LightCraft?
 
-The presets need the Channel Mixer from
-[storytold/lightcraft#3579](https://github.com/storytold/lightcraft/pull/3579). Until it's merged:
+**LightCraft 0.24.0 or newer** ([releases](https://github.com/storytold/lightcraft/releases)). The Channel Mixer
+arrived in 0.23.0 ([storytold/lightcraft#3579](https://github.com/storytold/lightcraft/pull/3579)), and 0.24.0 added
+the **Infrared camera look** the presets are made for
+([storytold/lightcraft#6539](https://github.com/storytold/lightcraft/pull/6539)).
 
-- **In your browser:** the [IR playground](https://darthnut.github.io/lightcraft-ir-recipes/) is a test build with the
-  mixer and these presets already built in. Nothing to install.
-- **On the desktop:** build the pull request's branch (you need [Rust](https://rustup.rs)):
-
-  ```bash
-  git clone --branch feat/channel-mixer https://github.com/darthnut/lightcraft.git lightcraft-mixer
-  ```
-
-  ```bash
-  cd lightcraft-mixer
-  ```
-
-  ```bash
-  cargo run --release -p lightcraft -- --library ~/lightcraft-mixer-test
-  ```
-
-  The `--library` folder keeps this test build away from your real LightCraft library.
+In 0.23.0 the presets import and apply, but without Infrared camera look an IR raw starts out much redder, so most of
+them don't give the looks described here. In older versions, without the Channel Mixer, only the white balance and
+tone settings apply, which gives a strong blue cast.
 
 ## How they were made
 
 - **Fitted to one photo.** The colours of snow, foliage and sky were measured in one raw from a Sony A6000 with a
   590 nm filter, each "wild" mixer was solved to send those colours to a target hue, and the result was checked by
   rendering it. Other filters, sensors and subjects will land differently.
-- **Always pickable.** In every picked preset, each mixer row adds up to 100 %, which guarantees the picker can solve
-  it, whatever the camera.
+- **Always pickable, with one exception.** In every picked preset but Amber Forest, each mixer row adds up to 100 %,
+  which guarantees the picker can solve it, whatever the camera. Amber Forest was fitted by rendering it in
+  LightCraft until it matched a target look, and its rows don't add up to 100 %. The pick solves it on the photo it
+  was fitted to, but on another photo it may refuse ("can't be made neutral"): try another neutral spot, or use
+  Gold Foliage or Classic Swap.
 
 `make_recipes.py` generates `IR Recipes.lcpreset` and every file in `presets`: edit the numbers there, never a
 `.lcpreset` by hand, then run

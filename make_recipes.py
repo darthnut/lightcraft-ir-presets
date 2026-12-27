@@ -1,5 +1,5 @@
-"""Builds IR Recipes.lcpreset (all fifteen) and presets/<group>/<id>.lcpreset (one each): channel-mixer looks for a 590 nm infrared camera.
-Every recipe that wants a neutral pick has mixer rows summing to 100 %, so the picker can always solve it."""
+"""Builds IR Recipes.lcpreset (all sixteen) and presets/<group>/<id>.lcpreset (one each): channel-mixer looks for a 590 nm infrared camera.
+Every recipe that wants a neutral pick has mixer rows summing to 100 % so the picker can always solve it, except Amber Forest (see its note)."""
 import json, os, sys
 
 def mix(r, g, b):
@@ -28,6 +28,12 @@ R = [
   {"channel_mixer": mix([100, 0, 0], [100, 0, 0], [100, 0, 0]), "light": {"contrast": 10}, "effects": {"clarity": -30}}),
  ("aerochrome", W, "Faux Aerochrome: red foliage, blue sky (pick snow/cloud/concrete)", "neutral",
   {"channel_mixer": mix([-10, -30, 140], [10, 150, -60], [140, 90, -130]), "color": {"vibrance": 10}}),
+ # The amber-gold foliage under a teal-blue sky that Faux Aerochrome's settings gave in LightCraft 0.23, where an IR
+ # camera's look was refused (storytold/lightcraft#5533), re-fitted so it gives that look with Profile > Infrared camera
+ # look ON (LightCraft 0.24+): render-in-the-loop, sky colour weighted 3x, every value within +-200. Its rows don't sum
+ # to 100 %: the pick rescales them, and it solves on the 590 nm photo it was fitted to, but isn't guaranteed to.
+ ("amber-forest", W, "Amber Forest, Teal Sky (pick snow/cloud/concrete)", "neutral",
+  {"channel_mixer": mix([-10, -99, 200], [104, 14, -39], [147, 97, -178]), "color": {"vibrance": 10}}),
  ("fake-summer", W, "Fake Summer: green foliage (pick snow/cloud/concrete)", "neutral",
   {"channel_mixer": mix([-170, 140, 130], [-30, 20, 110], [20, 110, -30])}),
  ("teal-forest", W, "Teal Forest, Orange Sky (pick snow/cloud/concrete)", "neutral",
@@ -99,7 +105,7 @@ if __name__ == "__main__":
     assert ("light", "exposure") not in shared, "Exposure is the photographer's: no recipe may set it"
     presets = [{"id": f"ir-recipe-{i}", "name": n, "group": g, "settings": {"wb": WB if p else AS_SHOT} | with_neutrals(s, shared)}
                for i, g, n, p, s in R]
-    # Writes, under the folder given (default: here): all fifteen in one file to install everything; each group in
+    # Writes, under the folder given (default: here): all sixteen in one file to install everything; each group in
     # one file (presets/ir-presets-<group>.lcpreset); and each preset on its own under presets/<n>-<group>/. A preset
     # keeps its group in all three, and importing one that is already installed (same name, group and settings) is
     # skipped, so they can be mixed. File names are unique across folders: the release attaches them all side by side.
