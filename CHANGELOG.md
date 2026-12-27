@@ -9,7 +9,10 @@
 - **New preset: Amber Forest, Teal Sky** (Wild group): amber-gold foliage under a teal sky. Its mixer rows don't add
   up to 100 %, so the pick may refuse on some photos; see the README.
 - **A guide to editing infrared photos in LightCraft** ([GUIDE.md](GUIDE.md)).
-- The other fifteen presets are unchanged.
+- **White Foliage, Gold Foliage, Mars Holiday and Day for Night re-fitted** for Infrared camera look. With it on,
+  their old settings came out darker and duller, and Day for Night almost black. Their mixer rows still add up to
+  100 %, so the pick is still guaranteed; Day for Night's tone curve is lighter. The other eleven are unchanged.
+- **A new contact sheet** with all sixteen, rendered in LightCraft 0.24 with Infrared camera look on.
 
 ## 1.2.0
 

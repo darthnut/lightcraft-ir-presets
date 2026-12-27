@@ -15,10 +15,13 @@ R = [
  ("mt-hood-pink", C, "Mt Hood Pink (pick snow/cloud/concrete)", "neutral",
   {"channel_mixer": SWAP, "color": {"vibrance": 35, "saturation": 7},
    "mixer": {"magenta": {"hue": 100}, "purple": {"hue": 100}}, "curve": {"darks": 19, "highlights": -36}}),
+ # White Foliage, Gold Foliage, Mars and Day for Night were re-fitted for Infrared camera look ON (LightCraft 0.24+):
+ # render-in-the-loop on the 590 nm photo, against the look each had when it was made, rows still summing to 100 %
+ # (Day for Night's tone curve too).
  ("white-foliage", C, "White Foliage, Blue Sky (pick foliage)", "foliage",
-  {"channel_mixer": mix([-40, 0, 140], [50, -20, 70], [0, 30, 70]), "color": {"vibrance": 10}}),
+  {"channel_mixer": mix([-68, 55, 113], [61, 28, 11], [2, 95, 3]), "color": {"vibrance": 10}}),
  ("gold-foliage", C, "Gold Foliage, Blue Sky (pick snow/cloud/concrete)", "neutral",
-  {"channel_mixer": mix([-20, 0, 120], [60, 0, 40], [140, 90, -130]), "color": {"vibrance": 10}}),
+  {"channel_mixer": mix([48, -41, 93], [140, -42, 2], [200, 77, -177]), "color": {"vibrance": 10}}),
  ("pastel", C, "Soft Pastel, half swap (pick snow/cloud/concrete)", "neutral",
   {"channel_mixer": mix([40, 0, 60], [0, 100, 0], [60, 0, 40]), "color": {"vibrance": 20},
    "light": {"contrast": -15}, "grading": {"highlights": {"hue": 330, "sat": 8}, "shadows": {"hue": 200, "sat": 10}}}),
@@ -47,11 +50,11 @@ R = [
    "vignette": {"amount": -60}, "grain": {"amount": 45}}),
  ("day-for-night", S, "Day for Night (pick snow/cloud/concrete)", "neutral",
   # dark by the tone curve and grading, not Exposure (which stays the photographer's): about what -1.8 EV gave
-  {"channel_mixer": SWAP, "light": {"contrast": 20}, "color": {"saturation": -40},
-   "curve": {"highlights": -100, "lights": -100, "darks": -80, "shadows": -60},
+  {"channel_mixer": mix([15, -11, 96], [-40, 116, 24], [105, -33, 28]), "light": {"contrast": 20}, "color": {"saturation": -40},
+   "curve": {"highlights": -96, "lights": -96, "darks": -28, "shadows": -4},
    "grading": {"global": {"hue": 220, "sat": 35, "lum": -60}}}),
  ("mars", S, "Mars Holiday (pick foliage)", "foliage",
-  {"channel_mixer": mix([120, 0, -20], [40, 60, 0], [0, 30, 70]), "grading": {"global": {"hue": 22, "sat": 40}},
+  {"channel_mixer": mix([113, 18, -31], [48, 93, -41], [-12, 47, 65]), "grading": {"global": {"hue": 22, "sat": 40}},
    "color": {"vibrance": 20}}),
 ]
 

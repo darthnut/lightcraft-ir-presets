@@ -9,7 +9,9 @@ Mixer**: classic red/blue swaps, a few wild false-colour looks, and some silly o
 New to infrared editing? [The guide](GUIDE.md) walks through an IR raw from start to finish and explains what the
 presets do.
 
-![Fifteen of the presets on one 590 nm photo of Mt. Hood](images/contact-sheet.jpg)
+![The sixteen presets on one 590 nm photo of Mt. Hood](images/contact-sheet.jpg)
+
+*Each with Infrared camera look on and its pick, with Exposure raised by 1.2 on every photo to show the colours.*
 
 ## Install
 

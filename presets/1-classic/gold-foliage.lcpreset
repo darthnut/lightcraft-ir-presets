@@ -14,19 +14,19 @@
         },
         "channel_mixer": {
           "red": {
-            "red": -20,
-            "green": 0,
-            "blue": 120
+            "red": 48,
+            "green": -41,
+            "blue": 93
           },
           "green": {
-            "red": 60,
-            "green": 0,
-            "blue": 40
+            "red": 140,
+            "green": -42,
+            "blue": 2
           },
           "blue": {
-            "red": 140,
-            "green": 90,
-            "blue": -130
+            "red": 200,
+            "green": 77,
+            "blue": -177
           }
         },
         "color": {

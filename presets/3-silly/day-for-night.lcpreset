@@ -14,19 +14,19 @@
         },
         "channel_mixer": {
           "red": {
-            "red": 0,
-            "green": 0,
-            "blue": 100
+            "red": 15,
+            "green": -11,
+            "blue": 96
           },
           "green": {
-            "red": 0,
-            "green": 100,
-            "blue": 0
+            "red": -40,
+            "green": 116,
+            "blue": 24
           },
           "blue": {
-            "red": 100,
-            "green": 0,
-            "blue": 0
+            "red": 105,
+            "green": -33,
+            "blue": 28
           }
         },
         "light": {
@@ -37,10 +37,10 @@
           "vibrance": 0
         },
         "curve": {
-          "highlights": -100,
-          "lights": -100,
-          "darks": -80,
-          "shadows": -60
+          "highlights": -96,
+          "lights": -96,
+          "darks": -28,
+          "shadows": -4
         },
         "grading": {
           "global": {

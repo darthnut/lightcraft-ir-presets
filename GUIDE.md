@@ -108,7 +108,7 @@ pick on snow or cloud:
 | Preset | Red Output (R / G / B) | Green Output (R / G / B) | Blue Output (R / G / B) |
 | --- | --- | --- | --- |
 | Classic Swap | 0 / 0 / 100 | 0 / 100 / 0 | 100 / 0 / 0 |
-| Gold Foliage, Blue Sky | −20 / 0 / 120 | 60 / 0 / 40 | 140 / 90 / −130 |
+| Gold Foliage, Blue Sky | 48 / −41 / 93 | 140 / −42 / 2 | 200 / 77 / −177 |
 | Teal Forest, Orange Sky | 80 / 90 / −70 | 10 / −10 / 100 | −150 / 50 / 200 |
 | Lava Fields | 80 / −30 / 50 | −70 / 100 / 70 | 130 / 50 / −80 |
 | Alien Planet | 0 / 20 / 80 | 130 / 110 / −140 | 30 / −10 / 80 |
